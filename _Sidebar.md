@@ -1,4 +1,6 @@
 * [**HOME**](https://github.com/haiderCho/CSE327-Project/wiki)
 * [**Team Info**](https://github.com/haiderCho/CSE327-Project/wiki/Team-Info)
+* [**Meeting Agenda 1**](https://github.com/haiderCho/CSE327-Project/wiki/Meeting-Agenda-1)
+* [**Meeting Minutes 1**](https://github.com/haiderCho/CSE327-Project/wiki/Meeting-Minutes-1)
 * [**Coding Standards**](https://github.com/haiderCho/CSE327-Project/wiki/Coding-Standards)
-*
+* [**SRS**](https://github.com/haiderCho/CSE327-Project/wiki/SRS)

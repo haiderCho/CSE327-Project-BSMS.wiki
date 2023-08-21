@@ -8,5 +8,5 @@
   |[Arvin Ishrar Islam](https://github.com/ArvinIshrarIslam788)| 2012788042 |
   |     [S. M. Abrar Rajin](https://github.com/Abrar-Rajin)    | 2013262642 |
   | [Rafat Istiak Alam Rashik](https://github.com/rafatistiak) | 2013999642 |
-  |     Marufur Rashid       | 2021993692 |
+  |  [Marufur Rashid](https://github.com/marufur-rashid)       | 2021993692 |
 

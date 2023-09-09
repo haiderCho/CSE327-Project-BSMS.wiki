@@ -2,5 +2,7 @@
 * [**Team Info**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Team-Info)
 * [**Meeting Agenda 1**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Agenda-1)
 * [**Meeting Minutes 1**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Minutes-1)
-* [**Coding Standards**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Coding-Standards)
 * [**SRS**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/SRS)
+* [**Meeting Agenda 2**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Agenda-2)
+* [**Meeting Minutes 2**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Minutes-2)
+* [**Coding Standards**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Coding-Standards)

@@ -7,3 +7,11 @@
 * [**Meeting Minutes 2**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Minutes-2)
 * [**Coding Standards**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Coding-Standards)
 * [**SDS**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/SDS)
+<!--
+* [**Documentation Tool**]
+* [**Meeting Agenda 3**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Agenda-3)
+* [**Meeting Minutes 3**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Minutes-3)
+* [**Database Schema**]
+* [**UI Design**]
+* [**Unit Test**]
+-->

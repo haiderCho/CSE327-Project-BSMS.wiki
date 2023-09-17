@@ -1,7 +1,5 @@
 <h1 align="center"> 
 Software Requirements Specification <br>
-for <br>
-Book Store Management System (BSMS) 
 </h1>
 
 <div align="right">  

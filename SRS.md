@@ -97,17 +97,142 @@ Book Store Management System (BSMS)
   # Chapter 3
   ## Requirements
     
-  ### 3.1 Functional Requirements [Initial]: 
-   * Secure registration and profile management facilities for Customers 
-   * Browsing through the e-store to see the items that are there in each category of products like books (Biographies , History, Fiction etc.). 
-   * Adequate searching mechanisms for easy and quick access to particular products and services.
-   * Creating a Shopping cart so that customers can shop "n" no. of items and checkout finally with the entire shopping carts. Customers can add or delete items in the cart. 
-   * Regular updates to registered customers of the BSMS about new arrivals. 
-   * Strategic data and graphs for Administrators and Shop owners about the items that are popular in each category and age group. 
-   * Maintaining database of customers and inventories. 
-   * Shop employees are responsible for internal affairs like processing orders, assure home delivery, getting customer's delivery-time feedback, updating order's status and answering client's queries online. 
-   * Feedback mechanism, so that customers can give feedback for the product or service which they have purchased. Also facility rating of individual products by relevant customers. 
-   * Adequate payment mechanism and gateway for all popular credit cards, cheques and other relevant payment options, as available from time to time. 
+  ### 3.1 Functional Requirements:  
+
+  **As a avid reader and book enthusiast,**
+  **I want** to be able to purchase books online from a reputable bookstore, 
+  **So that** I can easily access and enjoy a wide variety of books without the need to visit a physical store.
+
+
+ #### Scenario 1: Browsing and Searching for Books 
+   - **Given** I am on the bookstore's homepage,
+   - **When** I type the name of a book or author in the search bar and press enter,
+   - **Then** I should see a list of relevant search results, including book titles, authors, and book covers.
+
+ #### Confirmation  
+   * Home Page will have browsing and searching function for books.
+
+
+ #### Scenario 2: Viewing Book Details 
+   - **Given** I am viewing the list of search results,
+   - **When** I click on a book's title or cover image,
+   - **Then** I should be taken to a detailed page for that book, displaying information such as the book's title, author, price, description, and 
+    customer reviews.
+
+ #### Confirmation  
+   * By clicking on the book user will be able to view book details.
+
+
+ #### Scenario 3: Adding Books to Cart  
+   - **Given** I am on the book's detailed page,
+   - **When** I decide to purchase the book,
+   - **Then** I should have the option to add the book to my shopping cart.
+
+ #### Confirmation  
+   * User will be able to add books to cart from book details page.
+
+
+ #### Scenario 4: Managing the Shopping Cart  
+   - **Given** I have added one or more books to my shopping cart,
+   - **When** I click on the shopping cart icon or navigate to the cart page,
+   - **Then** I should see a list of the books in my cart, along with the quantity and total price for each item.
+   - **And** I should have the option to update the quantity or remove items from the cart.
+
+ #### Confirmation  
+   * User will be able to see all the books in their cart along with individual price quantity and total price.
+   * User will be able to increase/decrease quantity or even completely remove books from cart.
+
+
+ #### Scenario 5: Proceeding to Checkout  
+   - **Given** I have reviewed the items in my shopping cart and am ready to make a purchase,
+   - **When** I click on the "Checkout" button,
+   - **Then** I should be prompted to provide my shipping information, including name, address, and payment details.
+   - **And** I should have the option to review my order and make any necessary changes before confirming the purchase.
+
+ #### Confirmation  
+   * Once User is ready to check out, user will be prompted to a page for their shipping information.
+
+
+ #### Scenario 6: Completing the Purchase  
+   - **Given** I have entered all the required information and reviewed my order,
+   - **When** I click the "Place Order" button,
+   - **Then** I should receive a confirmation message indicating that my order has been successfully placed.
+   - **And** I should receive an email confirmation with the order details and a receipt.
+
+ #### Confirmation  
+   * After providing the shipping information the user can finally complete their purchase.
+
+
+ #### Scenario 7: Accessing Purchased Books  
+   - **Given** I have completed a purchase,
+   - **When** I log in to my account,
+   - **Then** I should have access to a "My Library" section where I can view and download the books I've purchased.
+
+ #### Confirmation  
+   * 
+
+
+ #### Scenario 8: Customer Support 
+   - **Given** I encounter any issues or have questions during the purchasing process,
+   - **When** I need assistance,
+   - **Then** I should have access to customer support through email, chat, or a phone number for prompt assistance.
+
+ #### Confirmation  
+   * User will be able to contact the admin through Contact page (not real time communication).
+
+
+ #### Scenario 9: Wishlist  
+   - **Given** I am browsing books,
+   - **When** I find a book I'm interested in but not ready to purchase,
+   - **Then** I should have the option to add it to a "Wishlist" for future reference and potential purchase.
+
+ #### Confirmation  
+   * 
+
+
+ #### Scenario 10: Recommendations and Personalization
+   - **Given** I have made previous purchases or added books to my Wishlist,
+   - **When** I log in,
+   - **Then** I should receive personalized book recommendations based on my past interactions and preferences.
+
+ #### Confirmation  
+   * 
+
+
+ #### Scenario 11: User Reviews
+   - **Given** I have purchased a book,
+   - **When** I log in,
+   - **Then** I should have the option to leave a review and rating for the book to help other users make informed decisions.
+
+ #### Confirmation  
+   * 
+
+
+ #### Scenario 12: Order Tracking 
+   - **Given** I have completed a purchase,
+   - **When** I want to track the status of my order,
+   - **Then** I should be able to check the order status and estimated delivery date in my account.
+
+ #### Confirmation  
+   * 
+
+
+ #### Scenario 13: Returns and Refunds 
+   - **Given** I have received a book that is damaged or not as described,
+   - **When** I contact customer support within a reasonable timeframe,
+   - **Then** I should be able to initiate a return and request a refund or replacement.
+
+ #### Confirmation  
+   * 
+
+
+ #### Scenario 14: Security and Privacy 
+   - **Given** I am using the online bookstore,
+   - **Then** my personal and payment information should be securely stored and protected to ensure the privacy and security of my data.
+
+ #### Confirmation  
+   * Confidential Data will be securely stored in a database.
+
 
   ### 3.2 Non Functional Requirements [Initial]: 
    * Secure access of confidential data (user details). 
@@ -156,6 +281,7 @@ Book Store Management System (BSMS)
  
   <br>
 
-  | Revision |     Date    |                 Author(s)              |  Description  |
-  | :------: | :---------: | :------------------------------------: | :-----------: |
-  |     1    |  22.08.2023 |   [NHC](https://github.com/haiderCho)  |               |
+  | Revision |     Date    |                 Author(s)              |    Description    |
+  | :------: | :---------: | :------------------------------------: | :---------------: |
+  |     1    |  22.08.2023 |   [NHC](https://github.com/haiderCho)  |     Completed     |
+  |     2    |  02.09.2023 |   [NHC](https://github.com/haiderCho)  | User Story Updated|

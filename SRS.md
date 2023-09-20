@@ -164,7 +164,7 @@ Software Requirements Specification <br>
  #### Scenario 7: Accessing Purchased Books  
    - **Given** I have completed a purchase,
    - **When** I log in to my account,
-   - **Then** I should have access to a "My Library" section where I can view and download the books I've purchased.
+   - **Then** I should have access to a "My Library" section where I can view the books I've purchased.
 
  #### Confirmation  
    * 

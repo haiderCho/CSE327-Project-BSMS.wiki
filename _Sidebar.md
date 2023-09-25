@@ -6,9 +6,11 @@
 * [**Meeting Agenda 2**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Agenda-2)
 * [**Meeting Minutes 2**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Minutes-2)
 * [**Coding Standards**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Coding-Standards)
-* [**SDS**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/SDS)
+* [**Strategy & Design Pattern**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Strategy-&-Design-Pattern)
+* [**SDS**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/SDS) 
+
 <!--
-* [**Documentation Tool**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Documentation-Tool)
+* [**Documentation Tool**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Documentation-Tool) 
 * [**Meeting Agenda 3**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Agenda-3)
 * [**Meeting Minutes 3**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Minutes-3)
 * [**Database Schema**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Database-Schema)

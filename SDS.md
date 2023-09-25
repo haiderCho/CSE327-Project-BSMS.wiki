@@ -37,6 +37,9 @@
 ![SD ShoppingCart](https://github.com/haiderCho/CSE327-Project-BSMS/blob/main/Documents/SDS/SD-ShoppingCart.png)
 <p align="right"> Prepared by: NHC </p> 
 
+![SD ShoppingCart](https://github.com/haiderCho/CSE327-Project-BSMS/blob/main/Documents/SDS/SD-ShoppingCart.png)
+<p align="right"> Prepared by: NHC </p> 
+
 ***
 
 <h2 align="center"> Class Diagram </h2> 

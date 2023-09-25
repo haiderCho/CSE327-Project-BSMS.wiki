@@ -24,6 +24,13 @@
 ![Sign Up](https://github.com/haiderCho/CSE327-Project-BSMS/blob/main/Documents/SDS/SD-SignUp.png)
 <p align="right"> Prepared by: SMAR </p> 
 
+
+<h3 align="center"> Sequence Diagram: Book Filter </h3> 
+
+![Sign Up](https://github.com/haiderCho/CSE327-Project-BSMS/blob/main/Documents/SDS/Book%20Filter_Sequence%20Diagram.png)
+<p align="right"> Prepared by: SMAR </p> 
+
+
 <h3 align="center"> Sequence Diagram: Sign In </h3> 
 
 ![SD Sign In](https://github.com/haiderCho/CSE327-Project-BSMS/blob/main/Documents/SDS/SD-SignIn.png)

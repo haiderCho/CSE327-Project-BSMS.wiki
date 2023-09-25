@@ -37,8 +37,8 @@
 ![SD ShoppingCart](https://github.com/haiderCho/CSE327-Project-BSMS/blob/main/Documents/SDS/SD-ShoppingCart.png)
 <p align="right"> Prepared by: NHC </p> 
 
-![SD ShoppingCart](https://github.com/haiderCho/CSE327-Project-BSMS/blob/main/Documents/SDS/SD-ShoppingCart.png)
-<p align="right"> Prepared by: NHC </p> 
+![SD Book Filter](https://github.com/haiderCho/CSE327-Project-BSMS/blob/main/Documents/SDS/Book%20Filter_Sequence%20Diagram.png)
+<p align="right"> Prepared by: SMAR </p> 
 
 ***
 

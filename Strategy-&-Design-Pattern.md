@@ -13,8 +13,6 @@ So, we decided on Spiral SDLC;
 
 ## ARCHITECTURAL DESIGN PATTERN
 
-As per the requirement of the project, We have chosen the **Event-Driven Architecture** as the architecture of developing the project.  
+As per the requirement of the project, We have chosen the ** ** as the architecture of developing the project.  
 
-**Why:** An event-driven architecture can be beneficial for handling various events in a book store, such as order placements, inventory updates, and user interactions. Events can trigger specific actions, and the system can react in real-time to events like new book arrivals or user reviews. This approach allows for asynchronous processing, which can enhance system responsiveness.
-
-
+**Why:** 

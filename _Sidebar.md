@@ -13,7 +13,4 @@
 * [**Meeting Minutes 3**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Meeting-Minutes-3)
 * [**UI Design**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/UI-Design)
 * [**Database Schema**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Database-Schema)
-
-<!--
 * [**Unit Test**](https://github.com/haiderCho/CSE327-Project-BSMS/wiki/Unit-Test)
--->
